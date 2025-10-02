@@ -1,0 +1,15 @@
+name: trio-wes-env
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - fastqc=0.12.1
+  - multiqc=1.31
+  - fastp=1.0.1
+  - bwa=0.7.19
+  - samtools=1.22.1
+  - picard=3.4.0
+  - gatk4=4.6.2.0
+  - bcftools=1.22
+  - perl=5.32.1
