@@ -18,10 +18,8 @@ This pipeline automates the analysis of Whole-Exome Sequencing (WES) data from a
 * **Automated Filtering:** Identifies and annotates candidate *de novo* variants.
 
 ### Pipeline Diagram
-```
-![TRIO WES Pipeline](assets/pipeline_workflow.png)
 
-```
+![TRIO WES Pipeline](assets/pipeline_workflow.png)
 
 
 ## Setup & Installation
@@ -131,5 +129,6 @@ This pipeline was built using [Nextflow](https://www.nextflow.io) and utilizes n
 ---
 
 ## License
+
 
 This project is licensed under the MIT License. See the LICENSE file for details.
